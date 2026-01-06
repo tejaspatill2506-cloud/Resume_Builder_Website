@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---------- BASIC BACKGROUND ---------- */
+body {
+    min-height: 100vh;
+    background-color: #0b1f33;
+    color: #e6f1ff;
+}
+
+/* ---------- CENTER PAGE ---------- */
+.page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* ---------- FORM CARD ---------- */
+.form-card {
+    width: 420px;
+    padding: 30px;
+    background-color: #112a45;
+    border-radius: 12px;
+    border: 1px solid #1e3a5f;
+}
+
+/* ---------- HEADINGS ---------- */
+.form-card h1,
+.header h1 {
+    text-align: center;
+    color: #ffffff;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #b0c4de;
+    margin-bottom: 20px;
+}
+
+/* ---------- FORM ---------- */
+.form-group {
+    display: flex;
+    gap: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #3a5f8a;
+    background-color: #0b1f33;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #9fb3c8;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #4da3ff;
+    outline: none;
+}
+
+/* ---------- BUTTON ---------- */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4da3ff;
+    color: #04131f;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3399ff;
+}
+
+/* ---------- PORTFOLIO PAGE ---------- */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: #112a45;
+    border-radius: 12px;
+    border: 1px solid #1e3a5f;
+}
+
+.header {
+    text-align: center;
+    border-bottom: 1px solid #1e3a5f;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+.email {
+    color: #b0c4de;
+}
+
+/* ---------- SECTIONS ---------- */
+.section {
+    margin-bottom: 25px;
+}
+
+.section h2 {
+    color: #4da3ff;
+    margin-bottom: 8px;
+}
+
+.section p {
+    color: #dce7f3;
+}
+
+/* ---------- SKILLS ---------- */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill {
+    padding: 5px 12px;
+    border-radius: 14px;
+    background-color: #0b1f33;
+    border: 1px solid #4da3ff;
+    color: #4da3ff;
+    font-size: 13px;
+}
